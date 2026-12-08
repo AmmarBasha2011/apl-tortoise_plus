@@ -1,0 +1,20 @@
+{
+  "name": "tortoise_plus",
+  "package": "tortoise-plus",
+  "version": "1.0.0",
+  "title": "مكتبة tortoise_plus — مكتبة tortoise للغة APL للغة APL",
+  "description": "مكتبة tortoise للغة APL. كلمات عربية للغة APL تلف حزمة tortoise.",
+  "entry": "tortoise_plus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tortoise-plus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tortoise_plus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tortoise_plus"
+}
